@@ -1,16 +1,18 @@
 # Martian Software, Inc.
 
-Martian Software is an independent software company created and run by [Marty Lamb](https://martylamb.com), with an inherently human-centered approach to software... "Martian" name notwithstanding.
+Independent software by [Marty Lamb](https://martylamb.com/) since 2003.
 
-Some of this philosophy can be found in [The Best Library Might Do Less](https://martiansoftware.com/articles/the-best-library-might-do-less).  Its key components include:
-- Both code and finished software should be immediately understandable by the people who use them
-- Local-first is often best.  For both users and developers.
-- Good tools should do their jobs and get out of your way.
-- Full privacy is the best default setting.
-- Developer ergonomics matter **a lot**.
+I make small, focused software that is easy to understand, maintain, and use, often with an emphasis on giving people control over their own software and data.
 
-I've been building software for [a while](https://martiansoftware.com/about).  If you have as well, you might remember some of my [previous projects](https://github.com/Martian-Software-Inc/first-martiansoftware-projects) like [Nailgun](https://github.com/facebookarchive/nailgun), a sort of CLI application server, and [JSAP](https://martiansoftware.com/jsap/), an object-aware command line parser for Java.
+## Software
 
-More open source libraries are in the works, several of which will be spun out of my first solo commercial product, [ChatKeeper](https://martiansoftware.com/chatkeeper).  ChatKeeper is a native desktop application that turns official ChatGPT exports into private, searchable Markdown and image files you can keep, organize, back up, link, and use with your own tools. Run it again with a future export, and it updates your existing files in place, even after you move, rename, or annotate them.
+**[ChatKeeper](https://martiansoftware.com/chatkeeper/)** — Keep your own local archive of your ChatGPT conversations.
 
-If you're building something thoughtful around privacy, local-first tools, developer experience, or software that both users and developers can actually understand, I'd love to compare notes.
+**[Earlier projects](https://github.com/Martian-Software-Inc/first-martiansoftware-projects)** — Libraries and tools that predate this GitHub organization.
+
+I occasionally write about software design, developer tools, related subjects, and of course my own products on the [Martian Software website](https://martiansoftware.com/articles/).
+
+A few examples:
+- [The Best Library Might Do Less](https://martiansoftware.com/articles/the-best-library-might-do-less)
+- [AI-Written Code Is Still *Your* Code. Are You OK With That?](https://martiansoftware.com/articles/ai-written-code-is-still-yours)
+- [Blaming the Agent](https://martiansoftware.com/articles/blaming-the-agent)
