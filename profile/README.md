@@ -6,9 +6,9 @@ I make small, focused software that is easy to understand, maintain, and use, of
 
 ## Software
 
-**[ChatKeeper](https://martiansoftware.com/chatkeeper/)** — Keep your own local archive of your ChatGPT conversations.
+**[ChatKeeper](https://martiansoftware.com/chatkeeper/)** — A super easy way to keep your own local archive with all of your ChatGPT conversations.
 
-**[Earlier projects](https://github.com/Martian-Software-Inc/first-martiansoftware-projects)** — Libraries and tools that predate this GitHub organization.
+**[Earlier projects](https://github.com/Martian-Software-Inc/first-martiansoftware-projects)** — Libraries and tools that predate this GitHub organization, like [Nailgun](https://martiansoftware.com/nailgun/) and [JSAP](https://martiansoftware.com/jsap/).
 
 I occasionally write about software design, developer tools, related subjects, and of course my own products on the [Martian Software website](https://martiansoftware.com/articles/).
 
