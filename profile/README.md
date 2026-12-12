@@ -16,3 +16,5 @@ A few examples:
 - [The Best Library Might Do Less](https://martiansoftware.com/articles/the-best-library-might-do-less)
 - [AI-Written Code Is Still *Your* Code. Are You OK With That?](https://martiansoftware.com/articles/ai-written-code-is-still-yours)
 - [Blaming the Agent](https://martiansoftware.com/articles/blaming-the-agent)
+
+If you're using something I've built, have ideas for making it better, or are just working on something you think might interest me, I'd love to [hear from you](mailto:hi@martylamb.com).
