@@ -1,6 +1,6 @@
 # Martian Software, Inc.
 
-Independent software by [Marty Lamb](https://martylamb.com/) since 2003.
+Independent software by [Marty Lamb](https://martylamb.com/) since 2003. ([GitHub](https://github.com/martylamb))
 
 I make small, focused software that is easy to understand, maintain, and use, often with an emphasis on giving people control over their own software and data.
 
